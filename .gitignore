@@ -164,3 +164,6 @@ storage/
 
 #PyCharm
 .idea/
+
+#Claude Code
+CLAUDE.md
